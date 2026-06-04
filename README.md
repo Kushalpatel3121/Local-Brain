@@ -51,30 +51,6 @@ Answer
 
 ---
 
-## Project Structure
-
-```text
-local-brain/
-├── data/               # Source documents
-├── embeddings/         # Vector database storage
-├── docs/               # Project documentation
-├── src/
-│   ├── ingestion/
-│   ├── retrieval/
-│   ├── embeddings/
-│   ├── llm/
-│   ├── api/
-│   └── ui/
-├── tests/
-├── .env
-├── .gitignore
-├── README.md
-├── requirements.txt
-└── pyproject.toml
-```
-
----
-
 ## Installation
 
 Clone the repository:
